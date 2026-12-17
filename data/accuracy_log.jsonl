@@ -216,3 +216,4 @@
 {"date":"2026-12-16","symbol":"SPY","was_correct":false,"actual_percent_change":"0.54315358","predicted_trend":"Bearish"}
 {"date":"2026-12-16","symbol":"AAPL","was_correct":true,"actual_percent_change":"-0.87280052","predicted_trend":"Bearish"}
 {"date":"2026-12-16","symbol":"NVDA","was_correct":false,"actual_percent_change":"0.38164635","predicted_trend":"Bearish"}
+{"date":"2026-12-17","symbol":"SOL/USD","was_correct":false,"actual_percent_change":"4.99908","predicted_trend":"Bearish"}
