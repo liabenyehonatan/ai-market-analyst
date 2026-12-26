@@ -248,3 +248,4 @@
 {"date":"2026-12-24","symbol":"SPY","was_correct":true,"actual_percent_change":"0.78835276","predicted_trend":"Bullish"}
 {"date":"2026-12-24","symbol":"AAPL","was_correct":false,"actual_percent_change":"0.94618486","predicted_trend":"Neutral"}
 {"date":"2026-12-24","symbol":"NVDA","was_correct":true,"actual_percent_change":"0.72438342","predicted_trend":"Bullish"}
+{"date":"2026-12-26","symbol":"SOL/USD","was_correct":false,"actual_percent_change":"-1.85728","predicted_trend":"Bullish"}
