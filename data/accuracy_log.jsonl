@@ -255,3 +255,8 @@
 {"date":"2026-12-30","symbol":"SPY","was_correct":true,"actual_percent_change":"0.014258420","predicted_trend":"Bullish"}
 {"date":"2026-12-30","symbol":"AAPL","was_correct":false,"actual_percent_change":"-0.20675420","predicted_trend":"Bullish"}
 {"date":"2026-12-30","symbol":"NVDA","was_correct":false,"actual_percent_change":"-1.44886","predicted_trend":"Bullish"}
+{"date":"2026-12-31","symbol":"SOL/USD","was_correct":true,"actual_percent_change":"3.19536","predicted_trend":"Bullish"}
+{"date":"2026-12-31","symbol":"TSLA","was_correct":true,"actual_percent_change":"0.019350636","predicted_trend":"Bullish"}
+{"date":"2026-12-31","symbol":"SPY","was_correct":true,"actual_percent_change":"-0.47970634","predicted_trend":"Neutral"}
+{"date":"2026-12-31","symbol":"AAPL","was_correct":false,"actual_percent_change":"-0.74857665","predicted_trend":"Neutral"}
+{"date":"2026-12-31","symbol":"NVDA","was_correct":true,"actual_percent_change":"-0.70242056","predicted_trend":"Bearish"}
